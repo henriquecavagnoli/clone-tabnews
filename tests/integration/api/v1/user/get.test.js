@@ -5,7 +5,7 @@ import setCookieParser from "set-cookie-parser";
 
 beforeAll(async () => {
   await orchestrator.waitForAllServices();
-  await orchestrator.clearDatabse();
+  await orchestrator.clearDatabase();
   await orchestrator.runPendingMigrations();
 });
 
