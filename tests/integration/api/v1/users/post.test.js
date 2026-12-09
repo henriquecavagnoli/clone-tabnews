@@ -5,7 +5,7 @@ import password from "models/password.js";
 
 beforeAll(async () => {
   await orchestrator.waitForAllServices();
-  await orchestrator.clearDatabse();
+  await orchestrator.clearDatabase();
   await orchestrator.runPendingMigrations();
 });
 

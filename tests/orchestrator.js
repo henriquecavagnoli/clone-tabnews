@@ -27,7 +27,7 @@ async function waitForAllServices() {
   }
 }
 
-async function clearDatabse() {
+async function clearDatabase() {
   await database.query("drop schema public cascade; create schema public;");
 }
 
@@ -50,7 +50,7 @@ async function createSession(userId) {
 
 const orchestrator = {
   waitForAllServices,
-  clearDatabse,
+  clearDatabase,
   runPendingMigrations,
   createUser,
   createSession,

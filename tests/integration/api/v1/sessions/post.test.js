@@ -5,7 +5,7 @@ import session from "models/session.js";
 
 beforeAll(async () => {
   await orchestrator.waitForAllServices();
-  await orchestrator.clearDatabse();
+  await orchestrator.clearDatabase();
   await orchestrator.runPendingMigrations();
 });
 
